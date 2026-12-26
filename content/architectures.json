@@ -1,0 +1,211 @@
+{
+  "$schema": "./schemas/architectures.schema.json",
+  "title": "Live Architecture Map",
+  "items": [
+    {
+      "id": "assistant-micro-frontends",
+      "label": "AI Assistant Micro-Frontend Monorepo",
+      "width": 600,
+      "height": 220,
+      "density": "comfortable",
+      "groups": [
+        { "label": "PNPM MONOREPO SHARED LAYER", "x": 130, "y": 144, "width": 362, "height": 66 }
+      ],
+      "nodes": [
+        {
+          "id": "shell",
+          "label": "Single-SPA Shell",
+          "sub": "Root Orchestrator",
+          "x": 72,
+          "y": 72,
+          "accent": "indigo",
+          "note": "Root Single-SPA shell orchestrating independent federated apps with zero-downtime routing."
+        },
+        {
+          "id": "ms-pkce",
+          "label": "Microsoft PKCE",
+          "sub": "OAuth 2.0 Auth",
+          "x": 212,
+          "y": 72,
+          "accent": "cyan",
+          "note": "Microsoft OAuth 2.0 PKCE authentication enforcing enterprise SSO and scoped session tokens."
+        },
+        {
+          "id": "federated",
+          "label": "Federated Apps",
+          "sub": "Micro-Frontends",
+          "x": 352,
+          "y": 72,
+          "accent": "blue",
+          "note": "Decoupled domain micro-frontends deployed independently across the assistant platform."
+        },
+        {
+          "id": "assistant-ui",
+          "label": "Assistant UI",
+          "sub": "Streaming Chat",
+          "x": 510,
+          "y": 34,
+          "accent": "emerald",
+          "note": "Conversational AI workspace with progressive SSE token streaming and persistent chat history."
+        },
+        {
+          "id": "admin-ui",
+          "label": "Admin UI",
+          "sub": "Guardrails & Audit",
+          "x": 510,
+          "y": 110,
+          "accent": "indigo",
+          "note": "Configurable assistant management, team-defined RBAC access controls, guardrails, and audit logs."
+        },
+        {
+          "id": "shared-client",
+          "label": "Shared Client",
+          "sub": "API & SSE SDK",
+          "x": 212,
+          "y": 178,
+          "accent": "cyan",
+          "note": "Shared pnpm monorepo client package standardizing typed REST/SSE streaming and auth interceptors."
+        },
+        {
+          "id": "design-system",
+          "label": "Design System",
+          "sub": "Storybook + Tailwind",
+          "x": 410,
+          "y": 178,
+          "accent": "emerald",
+          "note": "Reusable Storybook + Tailwind CSS component library enforcing UI consistency across federated apps."
+        }
+      ],
+      "edges": [
+        {
+          "id": "shell-auth",
+          "from": "shell",
+          "to": "ms-pkce",
+          "path": "M 134 72 L 150 72",
+          "durationSeconds": 1.8
+        },
+        {
+          "id": "auth-apps",
+          "from": "ms-pkce",
+          "to": "federated",
+          "path": "M 274 72 L 290 72",
+          "durationSeconds": 1.9
+        },
+        {
+          "id": "apps-assistant",
+          "from": "federated",
+          "to": "assistant-ui",
+          "path": "M 414 72 C 430 72, 426 34, 448 34",
+          "durationSeconds": 2.2
+        },
+        {
+          "id": "apps-admin",
+          "from": "federated",
+          "to": "admin-ui",
+          "path": "M 414 72 C 430 72, 426 110, 448 110",
+          "durationSeconds": 2.4
+        },
+        {
+          "id": "apps-client",
+          "from": "federated",
+          "to": "shared-client",
+          "path": "M 352 95 L 352 142 L 212 142 L 212 155",
+          "durationSeconds": 2.8
+        },
+        {
+          "id": "apps-design",
+          "from": "federated",
+          "to": "design-system",
+          "path": "M 352 95 L 352 142 L 410 142 L 410 155",
+          "durationSeconds": 2.6
+        }
+      ]
+    },
+    {
+      "id": "records-modular-monolith",
+      "label": "Records Modular Monolithic",
+      "width": 600,
+      "height": 176,
+      "density": "compact",
+      "nodes": [
+        {
+          "id": "web-ui",
+          "label": "Web UI",
+          "sub": "NextJS + Zustand",
+          "x": 64,
+          "y": 88,
+          "accent": "indigo",
+          "note": "Modular NextJS + TypeScript UI powered by Zustand, TanStack Query, and React Compiler (+70% perf)."
+        },
+        {
+          "id": "cognito",
+          "label": "Cognito PKCE",
+          "sub": "Zero-Dep Auth",
+          "x": 198,
+          "y": 88,
+          "accent": "cyan",
+          "note": "Custom zero-dependency AWS Cognito OAuth 2.0 PKCE flow in React eliminating third-party SDK overhead."
+        },
+        {
+          "id": "api-gateway",
+          "label": "AWS API Gateway",
+          "sub": "REST & Routing",
+          "x": 332,
+          "y": 88,
+          "accent": "blue",
+          "note": "Authenticated AWS API Gateway routing requests across Records Management and Document Service flows."
+        },
+        {
+          "id": "records-management",
+          "label": "Records Mgmt",
+          "sub": "Drizzle + PostgreSQL",
+          "x": 511,
+          "y": 44,
+          "width": 154,
+          "accent": "indigo",
+          "note": "Flow 1: Records management using Drizzle ORM + PostgreSQL for structured enterprise data."
+        },
+        {
+          "id": "document-service",
+          "label": "Document Service",
+          "sub": "AWS S3 Bucket",
+          "x": 511,
+          "y": 132,
+          "width": 154,
+          "accent": "emerald",
+          "note": "Flow 2: Document service backed by AWS S3 bucket for secure enterprise file storage and retrieval."
+        }
+      ],
+      "edges": [
+        {
+          "id": "ui-auth",
+          "from": "web-ui",
+          "to": "cognito",
+          "path": "M 122 88 L 140 88",
+          "durationSeconds": 1.6
+        },
+        {
+          "id": "auth-gateway",
+          "from": "cognito",
+          "to": "api-gateway",
+          "path": "M 256 88 L 274 88",
+          "durationSeconds": 1.8
+        },
+        {
+          "id": "gateway-records",
+          "from": "api-gateway",
+          "to": "records-management",
+          "path": "M 390 88 C 412 88, 412 44, 434 44",
+          "durationSeconds": 2
+        },
+        {
+          "id": "gateway-documents",
+          "from": "api-gateway",
+          "to": "document-service",
+          "path": "M 390 88 C 412 88, 412 132, 434 132",
+          "durationSeconds": 2.2
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "./schemas/site.schema.json",
+  "url": "https://portfolio.example",
+  "title": "Saurabh Shankariya | Principal / Staff Frontend Engineer",
+  "description": "Principal / Staff Frontend Engineer with 13+ years driving React, Next.js, micro-frontend architecture, and enterprise AI workflows.",
+  "locale": "en_US",
+  "defaultTheme": "dark",
+  "availability": {
+    "enabled": true,
+    "label": "Open to opportunities"
+  },
+  "navigation": [
+    { "id": "overview", "label": "Overview" },
+    { "id": "expertise", "label": "Expertise" },
+    { "id": "projects", "label": "Projects" },
+    { "id": "experience", "label": "Experience" }
+  ],
+  "askAiLabel": "Ask AI",
+  "skipLinkLabel": "Skip to content",
+  "toast": {
+    "copied": "copied to clipboard",
+    "failed": "could not be copied"
+  },
+  "notFound": {
+    "title": "Page not found",
+    "message": "The page you are looking for does not exist or has moved.",
+    "action": "Back to portfolio"
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "$schema": "./schemas/experience.schema.json",
+  "title": "Experience",
+  "items": [
+    {
+      "id": "numeric",
+      "company": "Numeric Technologies",
+      "client": "Global Media & Entertainment Company",
+      "role": "Senior Software Engineer",
+      "period": "Feb 2024 – Present",
+      "location": "Hyderabad",
+      "metrics": ["+70% Perf", "-25% Latency", "AI SSE UI"],
+      "bullets": [
+        "Architected frontend workflows for an enterprise AI assistant platform with configurable AI assistants, SSE token streaming, RBAC guardrails, and auditability.",
+        "Led phased Single-SPA micro-frontend migration for an enterprise records platform and built a zero-dependency AWS Cognito OAuth 2.0 PKCE auth flow in React.",
+        "Boosted records platform performance by 70% (React Compiler & code splitting) and cut latency by 25% (Zustand + TanStack Query).",
+        "Established pnpm monorepo, Storybook UI library, and customized GitHub Copilot / Claude Code workflows for team velocity."
+      ],
+      "tags": [
+        "React.js",
+        "Next.js",
+        "TypeScript",
+        "Single-SPA",
+        "TanStack Query",
+        "Zustand",
+        "AWS Cognito"
+      ]
+    },
+    {
+      "id": "advance",
+      "company": "Advance Auto Parts",
+      "client": "B2B Retail & Blockchain",
+      "role": "Principal Engineer",
+      "period": "Sep 2020 – Nov 2023",
+      "location": "Hyderabad",
+      "metrics": ["+55% Perf", "-40% Latency", "+34% Stability"],
+      "bullets": [
+        "Partnered with Enterprise Architecture to establish a commerce platform for scalable B2B retail and Web3.js blockchain applications.",
+        "Improved application performance by up to 55% via SSR/SSG and contributed to ~40% latency reduction across distributed systems.",
+        "Increased customer engagement and platform stability by ~34% through modular state architecture and tech-debt reduction.",
+        "Championed HLD/LLD documentation, code reviews, and CI/CD workflows across Docker, Salesforce Cloud, and Bitbucket."
+      ],
+      "tags": ["React.js", "SSR/SSG", "Web3.js", "Enterprise Architecture", "HLD/LLD", "Docker"]
+    },
+    {
+      "id": "deloitte",
+      "company": "Deloitte",
+      "client": "Investment Management",
+      "role": "Senior Consultant",
+      "period": "Sep 2017 – Aug 2020",
+      "location": "Hyderabad",
+      "metrics": ["3-Eng Lead", "react-i18next"],
+      "bullets": [
+        "Engineered enterprise investment management applications using React.js and Salesforce Lightning Web Components (LWC).",
+        "Led and coordinated a 3-member frontend team, driving sprint planning, UI delivery, and cross-functional client analysis.",
+        "Applied SOLID/DRY patterns, code splitting, and caching to strengthen performance, SEO, accessibility, and localization."
+      ],
+      "tags": ["React.js", "Salesforce LWC", "react-i18next", "SOLID/DRY", "Accessibility"]
+    },
+    {
+      "id": "cognizant",
+      "company": "Cognizant",
+      "client": "Product Audit Platform",
+      "role": "Associate (MEAN PWA)",
+      "period": "Sep 2016 – Jun 2017",
+      "location": "Hyderabad",
+      "metrics": ["MEAN Stack", "PWA"],
+      "bullets": [
+        "Designed and delivered full-stack features for a MEAN-stack Progressive Web Application (PWA) for product audits.",
+        "Built RESTful APIs with Node.js and Express.js paired with responsive Angular 4, LESS, and Service Worker interfaces."
+      ],
+      "tags": ["Node.js", "Express.js", "Angular 4", "PWA", "Service Workers"]
+    },
+    {
+      "id": "capgemini",
+      "company": "Capgemini",
+      "client": "Insurance Domain",
+      "role": "Senior Software Engineer",
+      "period": "Sep 2013 – Aug 2016",
+      "location": "Hyderabad",
+      "metrics": ["8+ UI Modules", "Enterprise Scale"],
+      "bullets": [
+        "Delivered scalable enterprise insurance web applications and engineered 8+ reusable UI components for cross-project reuse.",
+        "Strengthened platform workflows through REST API integrations, feature delivery, and systematic tech-debt reduction."
+      ],
+      "tags": ["JavaScript", "AngularJS", "Backbone.js", "RequireJS", "REST APIs"]
+    }
+  ]
+}

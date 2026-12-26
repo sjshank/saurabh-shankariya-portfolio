@@ -1,0 +1,7 @@
+.next/
+out/
+.wrangler/
+pnpm-lock.yaml
+content/schemas/
+playwright-report/
+test-results/

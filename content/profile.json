@@ -1,0 +1,37 @@
+{
+  "$schema": "./schemas/profile.schema.json",
+  "name": "Saurabh Shankariya",
+  "initials": "S.S",
+  "jobTitle": "Principal / Staff Frontend Engineer",
+  "avatar": "/DP.jpeg",
+  "eyebrow": "PRINCIPAL / STAFF FRONTEND ENGINEER • HYDERABAD, INDIA",
+  "headline": "Architecting & Building",
+  "headlineAccent": "Scalable Web Platforms and AI-Native UIs",
+  "summary": "13+ years driving React, Next.js, micro-frontend architecture, and enterprise AI workflows across retail, fintech, and media.",
+  "email": "sjshankariya@gmail.com",
+  "phone": "+91 80877 97428",
+  "labels": {
+    "copyEmail": "Copy Email",
+    "email": "Email",
+    "phone": "Phone number"
+  },
+  "links": [
+    {
+      "icon": "linkedin",
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/saurabh-shankariya-a9127349/"
+    },
+    { "icon": "github", "label": "GitHub", "url": "https://github.com/sjshank" }
+  ],
+  "metrics": {
+    "title": "Measurable Impact",
+    "items": [
+      { "value": "13+", "label": "Yrs Experience", "accent": "neutral" },
+      { "value": "70%", "label": "Platform Perf Gain", "accent": "emerald" },
+      { "value": "55%", "label": "SSR/SSG Boost", "accent": "cyan" },
+      { "value": "25–40%", "label": "Latency Cut", "accent": "indigo" }
+    ]
+  },
+  "education": "B.E. — St. Vincent Pallotti College of Engineering & Technology, Nagpur (2008–2013)",
+  "languages": ["English", "Hindi", "Marathi"]
+}

@@ -1,0 +1,161 @@
+@import 'tailwindcss';
+
+:root {
+  color-scheme: dark;
+  --canvas: #0a0a0a;
+  --surface: #111113;
+  --surface-raised: #161618;
+  --surface-active: #151519;
+  --control: #18181b;
+  --well: #0b0b0d;
+  --node: #121215;
+  --node-active: #171724;
+  --fg: #ffffff;
+  --fg-soft: #e4e4e7;
+  --fg-muted: #d4d4d8;
+  --fg-subtle: #a1a1aa;
+  --fg-faint: #8b8b95;
+  --line: rgb(255 255 255 / 0.1);
+  --line-strong: rgb(255 255 255 / 0.2);
+  --line-soft: rgb(255 255 255 / 0.05);
+  --tint: rgb(255 255 255 / 0.05);
+  --tint-strong: rgb(255 255 255 / 0.1);
+  --primary: #ffffff;
+  --primary-hover: #e4e4e7;
+  --on-primary: #000000;
+  --indigo-ink: #a5b4fc;
+  --indigo-mark: #818cf8;
+  --cyan-ink: #67e8f9;
+  --cyan-mark: #22d3ee;
+  --blue-ink: #93c5fd;
+  --blue-mark: #60a5fa;
+  --emerald-ink: #6ee7b7;
+  --emerald-mark: #34d399;
+  --danger-ink: #fda4af;
+  --danger-mark: #fb7185;
+  --glow: rgb(99 102 241 / 0.1);
+  --spotlight: rgb(99 102 241 / 0.12);
+  --dots: rgb(255 255 255 / 0.08);
+  --scrim: rgb(0 0 0 / 0.75);
+}
+
+[data-theme='light'] {
+  color-scheme: light;
+  --canvas: #fafafa;
+  --surface: #ffffff;
+  --surface-raised: #f4f4f5;
+  --surface-active: #f5f5ff;
+  --control: #ffffff;
+  --well: #f4f4f5;
+  --node: #ffffff;
+  --node-active: #eef2ff;
+  --fg: #09090b;
+  --fg-soft: #27272a;
+  --fg-muted: #3f3f46;
+  --fg-subtle: #52525b;
+  --fg-faint: #63636c;
+  --line: rgb(9 9 11 / 0.12);
+  --line-strong: rgb(9 9 11 / 0.24);
+  --line-soft: rgb(9 9 11 / 0.07);
+  --tint: rgb(9 9 11 / 0.04);
+  --tint-strong: rgb(9 9 11 / 0.08);
+  --primary: #18181b;
+  --primary-hover: #3f3f46;
+  --on-primary: #ffffff;
+  --indigo-ink: #4338ca;
+  --indigo-mark: #4f46e5;
+  --cyan-ink: #0e7490;
+  --cyan-mark: #0891b2;
+  --blue-ink: #1d4ed8;
+  --blue-mark: #2563eb;
+  --emerald-ink: #047857;
+  --emerald-mark: #059669;
+  --danger-ink: #be123c;
+  --danger-mark: #e11d48;
+  --glow: rgb(99 102 241 / 0.08);
+  --spotlight: rgb(99 102 241 / 0.07);
+  --dots: rgb(9 9 11 / 0.12);
+  --scrim: rgb(9 9 11 / 0.45);
+}
+
+@theme inline {
+  --color-canvas: var(--canvas);
+  --color-surface: var(--surface);
+  --color-surface-raised: var(--surface-raised);
+  --color-surface-active: var(--surface-active);
+  --color-control: var(--control);
+  --color-well: var(--well);
+  --color-node: var(--node);
+  --color-node-active: var(--node-active);
+  --color-fg: var(--fg);
+  --color-fg-soft: var(--fg-soft);
+  --color-fg-muted: var(--fg-muted);
+  --color-fg-subtle: var(--fg-subtle);
+  --color-fg-faint: var(--fg-faint);
+  --color-line: var(--line);
+  --color-line-strong: var(--line-strong);
+  --color-line-soft: var(--line-soft);
+  --color-tint: var(--tint);
+  --color-tint-strong: var(--tint-strong);
+  --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
+  --color-on-primary: var(--on-primary);
+  --color-indigo-ink: var(--indigo-ink);
+  --color-indigo-mark: var(--indigo-mark);
+  --color-cyan-ink: var(--cyan-ink);
+  --color-cyan-mark: var(--cyan-mark);
+  --color-blue-ink: var(--blue-ink);
+  --color-blue-mark: var(--blue-mark);
+  --color-emerald-ink: var(--emerald-ink);
+  --color-emerald-mark: var(--emerald-mark);
+  --color-danger-ink: var(--danger-ink);
+  --color-danger-mark: var(--danger-mark);
+  --color-glow: var(--glow);
+  --color-scrim: var(--scrim);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  button:not(:disabled) {
+    cursor: pointer;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--indigo-mark);
+    outline-offset: 2px;
+  }
+
+  ::selection {
+    background: color-mix(in srgb, var(--indigo-mark) 30%, transparent);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+
+    *,
+    ::before,
+    ::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+@utility bg-dot-grid {
+  background-image: radial-gradient(var(--dots) 1px, transparent 1px);
+  background-size: 26px 26px;
+}
+
+@utility bg-spotlight {
+  background: radial-gradient(
+    460px circle at var(--spotlight-x, 50%) var(--spotlight-y, 50%),
+    var(--spotlight),
+    transparent 45%
+  );
+}

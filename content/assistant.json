@@ -1,0 +1,64 @@
+{
+  "$schema": "./schemas/assistant.schema.json",
+  "title": "Command palette",
+  "placeholder": "Ask about Saurabh's architecture, +70% perf gains, or AI platforms...",
+  "actionsLabel": "Actions:",
+  "presetsLabel": "Ask AI (Simulated SSE Token Stream)",
+  "agentName": "saurabh-architecture-agent",
+  "streamingLabel": "SSE STREAMING...",
+  "completeLabel": "STREAM COMPLETE",
+  "emptyMessage": "Select any question above to stream a concise architectural answer.",
+  "actions": [
+    { "type": "go-to-section", "label": "Jump to Projects", "section": "projects" },
+    { "type": "go-to-section", "label": "Jump to Experience", "section": "experience" },
+    { "type": "copy-email", "label": "Copy Email" },
+    { "type": "next-diagram", "label": "Toggle Architecture Map" },
+    { "type": "next-theme", "label": "Switch Theme" }
+  ],
+  "presets": [
+    {
+      "id": "summary",
+      "query": "Summarize 13+ years of impact",
+      "tag": "EXECUTIVE",
+      "title": "13+ YEARS — PRINCIPAL / STAFF FRONTEND IMPACT",
+      "lines": [
+        "• Platform Architecture: Led multi-team React, Next.js, Single-SPA micro-frontend, and modular monolithic platforms across media, retail, and financial services.",
+        "• Measurable Speed: Delivered +70% performance gains on an enterprise records platform (React Compiler), +55% SSR/SSG speedups on a B2B commerce platform, and 25–40% latency reductions.",
+        "• Enterprise AI UI: Building an enterprise AI assistant platform with progressive SSE token streaming, RBAC guardrails, and review-backed Claude Code / Copilot workflows."
+      ]
+    },
+    {
+      "id": "assistant-platform",
+      "query": "Explain the AI Assistant Micro-Frontend Monorepo",
+      "tag": "AI-NATIVE UI",
+      "title": "ENTERPRISE AI ASSISTANT PLATFORM — MICRO-FRONTEND MONOREPO",
+      "lines": [
+        "1. Orchestration & Auth: Single-SPA Shell secured by Microsoft PKCE Auth routing to independent Federated Apps.",
+        "2. Parallel Apps: Assistant UI (progressive SSE Streaming Chat + history) and Admin UI (configurable assistants, RBAC guardrails, auditability).",
+        "3. Monorepo Foundation: pnpm workspace sharing a typed Shared Client SDK and a Storybook + Tailwind CSS Design System."
+      ]
+    },
+    {
+      "id": "records-performance",
+      "query": "How is the Records Modular Monolithic architected?",
+      "tag": "PERFORMANCE",
+      "title": "ENTERPRISE RECORDS PLATFORM — +70% PERF & -25% LATENCY",
+      "lines": [
+        "1. Frontend & Auth: Modular NextJS + TypeScript UI (Zustand + TanStack) -> Zero-dependency Cognito PKCE Auth -> AWS API Gateway.",
+        "2. Dual Backend Flows: Flow 1 handles Records Management (Drizzle ORM + PostgreSQL) and Flow 2 powers the Document Service (AWS S3 bucket).",
+        "3. Speed & Latency: React Compiler and code splitting delivered +70% performance, while Zustand + TanStack Query cut latency by 25%."
+      ]
+    },
+    {
+      "id": "cloud-security",
+      "query": "What is your cloud & security stack?",
+      "tag": "CLOUD & AUTH",
+      "title": "CLOUD, SECURITY & GOVERNANCE STACK",
+      "lines": [
+        "• Auth Architecture: Built zero-dependency AWS Cognito OAuth 2.0 PKCE and Microsoft PKCE flows in React.",
+        "• AWS & Data: Production exposure across Lambda, API Gateway, S3, CloudFront, Cognito, WAF, Cloudflare, Drizzle ORM, and PostgreSQL.",
+        "• CI/CD & Quality: pnpm + Turborepo monorepos, GitHub Actions validation, Vite/Vitest suites, and strict HLD/LLD governance."
+      ]
+    }
+  ]
+}

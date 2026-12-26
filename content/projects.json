@@ -1,0 +1,151 @@
+{
+  "$schema": "./schemas/projects.schema.json",
+  "title": "Selected Architecture & Case Studies",
+  "hint": "Click any card to inspect architecture",
+  "labels": {
+    "inspect": "Inspect Architecture",
+    "challenge": "Challenge",
+    "highlights": "Architecture Highlights",
+    "impact": "Measurable Impact",
+    "techStack": "Tech Stack",
+    "askAi": "Ask AI in ⌘K Palette",
+    "close": "Close"
+  },
+  "items": [
+    {
+      "id": "ai-assistant-platform",
+      "category": "AI-NATIVE MICRO-FRONTEND",
+      "title": "Enterprise AI Assistant Platform",
+      "client": "Global Media & Entertainment Company",
+      "summary": "Single-SPA micro-frontend monorepo with Microsoft PKCE Auth, Federated Apps (Assistant Streaming Chat + Admin UI), Shared Client, and Storybook + Tailwind CSS.",
+      "metrics": ["SSE Streaming", "RBAC & Audit"],
+      "topTags": ["Single-SPA", "Microsoft PKCE", "Storybook + Tailwind"],
+      "allTags": [
+        "React.js",
+        "TypeScript",
+        "Single-SPA",
+        "Microsoft PKCE Auth",
+        "SSE Token Streaming",
+        "pnpm Monorepo",
+        "Storybook",
+        "Tailwind CSS",
+        "RadixUI",
+        "Claude Code",
+        "GitHub Copilot"
+      ],
+      "challenge": "Enterprise teams needed a scalable, multi-app AI platform combining real-time conversational streaming with strict admin guardrails, access controls, and shared UI consistency.",
+      "highlights": [
+        "Architected a Single-SPA Shell with Microsoft PKCE Auth orchestrating independent Federated Apps: Assistant UI (Streaming Chat) and Admin UI.",
+        "Built a pnpm monorepo housing a Shared Client SDK and reusable Storybook + Tailwind CSS Design System.",
+        "Delivered progressive SSE token streaming, conversation history, team-defined RBAC guardrails, and review-backed Claude Code / Copilot workflows."
+      ],
+      "impact": [
+        "Progressive, low-latency token streaming for enterprise assistants",
+        "Unified design system & shared client contracts across federated apps",
+        "Enterprise-grade security guardrails and full conversation auditability"
+      ]
+    },
+    {
+      "id": "records-platform",
+      "category": "MODULAR MONOLITHIC PLATFORM",
+      "title": "Enterprise Records Platform",
+      "client": "Global Media & Entertainment Company",
+      "summary": "Modular monolithic platform built with NextJS Web UI (Zustand + TanStack), Cognito PKCE Auth, and AWS API Gateway branching into Records Mgmt (Drizzle + PostgreSQL) and Document Service (AWS S3).",
+      "metrics": ["+70% Perf", "-25% Latency"],
+      "topTags": ["NextJS + Zustand", "Cognito PKCE", "API GW → Drizzle & S3"],
+      "allTags": [
+        "Next.js",
+        "React.js",
+        "TypeScript",
+        "Modular Monolithic",
+        "Zustand",
+        "TanStack Query",
+        "React Compiler",
+        "Cognito PKCE Auth",
+        "AWS API Gateway",
+        "AWS S3",
+        "Drizzle ORM (Beginner)",
+        "PostgreSQL (Beginner)",
+        "Vite",
+        "Vitest"
+      ],
+      "challenge": "A legacy enterprise platform suffered from heavy third-party auth dependencies, sluggish rendering performance, and high client-server round-trip latency.",
+      "highlights": [
+        "Modernized the platform on a clean Modular Monolithic architecture: NextJS Web UI (Zustand + TanStack) -> Cognito PKCE Auth -> AWS API Gateway.",
+        "Split AWS API Gateway into 2 core flows: Flow 1 for Records Management (Drizzle ORM + PostgreSQL) and Flow 2 for Document Service (AWS S3 bucket).",
+        "Architected a zero-dependency AWS Cognito OAuth 2.0 PKCE flow and applied React Compiler + code splitting for +70% performance."
+      ],
+      "impact": [
+        "+70% application performance gain via React Compiler & render tuning",
+        "-25% latency reduction via Zustand & TanStack Query state optimization",
+        "Clean separation between structured records (Drizzle + PostgreSQL) and S3 document storage"
+      ]
+    },
+    {
+      "id": "b2b-commerce-platform",
+      "category": "B2B RETAIL & WEB3",
+      "title": "B2B Commerce Platform (Retail & Web3)",
+      "client": "North American Retailer",
+      "summary": "Multi-team B2B retail and distributed blockchain web platform engineered with React.js, Web3.js, and SSR/SSG architecture.",
+      "metrics": ["+55% Perf", "-40% Latency", "+34% Stability"],
+      "topTags": ["React.js", "SSR/SSG/CSR", "Clean/Layered"],
+      "allTags": [
+        "React.js",
+        "Next.js",
+        "TypeScript",
+        "ES6+",
+        "SSR/SSG/CSR",
+        "Clean/Layered",
+        "Modular Monolith",
+        "Redux",
+        "React Context",
+        "HLD/LLD & Mentoring",
+        "Code Splitting",
+        "REST",
+        "Node.js"
+      ],
+      "challenge": "Scaling mission-critical B2B retail and emerging distributed blockchain workflows across multiple engineering squads while improving speed and system resilience.",
+      "highlights": [
+        "Partnered with Enterprise Architecture to establish the B2B commerce platform using React.js, Web3.js, and modular state patterns.",
+        "Re-architected critical rendering paths with SSR and SSG to accelerate initial load and B2B catalog responsiveness.",
+        "Championed HLD/LLD documentation, code review standards, and streamlined Docker/Salesforce Cloud CI/CD."
+      ],
+      "impact": [
+        "+55% application performance improvement via SSR and SSG",
+        "~40% latency reduction through distributed blockchain architecture enhancements",
+        "~34% increase in customer engagement and overall system stability"
+      ]
+    },
+    {
+      "id": "investment-management-suite",
+      "category": "INVESTMENT MANAGEMENT",
+      "title": "Investment Management Suite",
+      "client": "Financial Services Client",
+      "summary": "Enterprise wealth platform built with React.js & Salesforce LWC, leading a 3-engineer frontend team with react-i18next localization.",
+      "metrics": ["3-Eng Team Lead", "SOLID / DRY"],
+      "topTags": ["React.js", "Web Accessibility", "Code Splitting"],
+      "allTags": [
+        "React.js",
+        "ES6+",
+        "HTML5/CSS3",
+        "Redux",
+        "Code Splitting",
+        "Web Accessibility",
+        "Clean/Layered",
+        "REST",
+        "HLD/LLD & Mentoring"
+      ],
+      "challenge": "Delivering high-trust, multi-region investment management interfaces requiring strict maintainability, accessibility, SEO, and seamless Salesforce ecosystem integration.",
+      "highlights": [
+        "Engineered enterprise investment management applications using React.js and Salesforce Lightning Web Components (LWC).",
+        "Led and coordinated a 3-member frontend team across sprint planning, UI delivery, and client requirement analysis.",
+        "Applied SOLID/DRY principles, code splitting, caching, and react-i18next localization for global readiness."
+      ],
+      "impact": [
+        "Consistent, maintainable UI delivery across complex financial workflows",
+        "Improved SEO, web accessibility, and multi-language localization",
+        "Elevated engineering quality through structured design patterns and reviews"
+      ]
+    }
+  ]
+}

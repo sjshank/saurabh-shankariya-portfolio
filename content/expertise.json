@@ -1,0 +1,97 @@
+{
+  "$schema": "./schemas/expertise.schema.json",
+  "title": "Technical Expertise",
+  "subtitle": "Core engineering domains, platform architecture & AI-assisted workflows",
+  "items": [
+    {
+      "id": "frontend",
+      "label": "Frontend & UI",
+      "skills": [
+        "React.js",
+        "Next.js",
+        "TypeScript",
+        "JavaScript (ES6+)",
+        "Material UI",
+        "RadixUI",
+        "Tailwind CSS",
+        "HTML5/CSS3"
+      ]
+    },
+    {
+      "id": "architecture",
+      "label": "Frontend & Platform Architecture",
+      "skills": [
+        "Modular Monolithic",
+        "Micro-frontends (Single-SPA)",
+        "Clean/Layered/Feature Architecture",
+        "Design Systems",
+        "Monorepo (pnpm, Turborepo)",
+        "Storybook"
+      ]
+    },
+    {
+      "id": "state",
+      "label": "State & Data Management",
+      "skills": [
+        "Zustand",
+        "TanStack Query",
+        "TanStack Table",
+        "TanStack Router",
+        "Redux",
+        "React Hooks & Context"
+      ]
+    },
+    {
+      "id": "performance",
+      "label": "Performance & Quality",
+      "skills": [
+        "React Compiler",
+        "SSR/CSR/SSG",
+        "Code Splitting",
+        "Caching",
+        "SEO",
+        "Web Accessibility",
+        "Vite",
+        "Vitest",
+        "CI/CD",
+        "TDD/BDD",
+        "SOLID/DRY",
+        "Redis Rate-Limiter",
+        "Idempotency Keys",
+        "Resource Compression"
+      ]
+    },
+    {
+      "id": "cloud",
+      "label": "Cloud, Auth & Backend",
+      "skills": [
+        "Node.js",
+        "Express.js",
+        "REST APIs",
+        "GraphQL (Basics)",
+        "OAuth 2.0 (PKCE)",
+        "AWS Exposure (Lambda, API Gateway, S3, CloudFront, Cognito, WAF)",
+        "Cloudflare",
+        "Drizzle ORM (Beginner)",
+        "PostgreSQL (Beginner)"
+      ]
+    },
+    {
+      "id": "ai",
+      "label": "AI Engineering & Leadership",
+      "skills": [
+        "Claude Code",
+        "GitHub Copilot",
+        "Copilot Instructions",
+        "Prompt Engineering",
+        "AI Agents",
+        "Platform Architecture",
+        "HLD/LLD",
+        "Technical Mentoring",
+        "GitHub Actions",
+        "Zod",
+        "React Hook Form"
+      ]
+    }
+  ]
+}
