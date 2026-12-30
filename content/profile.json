@@ -21,7 +21,12 @@
       "label": "LinkedIn",
       "url": "https://www.linkedin.com/in/saurabh-shankariya-a9127349/"
     },
-    { "icon": "github", "label": "GitHub", "url": "https://github.com/sjshank" }
+    { "icon": "github", "label": "GitHub", "url": "https://github.com/sjshank" },
+    {
+      "icon": "website",
+      "label": "Trailblazer",
+      "url": "https://www.salesforce.com/trailblazer/sshankariya"
+    }
   ],
   "metrics": {
     "title": "Measurable Impact",
