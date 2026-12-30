@@ -7,24 +7,24 @@
       "id": "frontend",
       "label": "Frontend & UI",
       "skills": [
-        "React.js",
-        "Next.js",
-        "TypeScript",
+        "HTML5/CSS3",
         "JavaScript (ES6+)",
         "Material UI",
+        "Next.js",
         "RadixUI",
+        "React.js",
         "Tailwind CSS",
-        "HTML5/CSS3"
+        "TypeScript"
       ]
     },
     {
       "id": "architecture",
       "label": "Frontend & Platform Architecture",
       "skills": [
-        "Modular Monolithic",
-        "Micro-frontends (Single-SPA)",
         "Clean/Layered/Feature Architecture",
         "Design Systems",
+        "Micro-frontends (Single-SPA)",
+        "Modular Monolithic",
         "Monorepo (pnpm, Turborepo)",
         "Storybook"
       ]
@@ -33,64 +33,66 @@
       "id": "state",
       "label": "State & Data Management",
       "skills": [
-        "Zustand",
-        "TanStack Query",
-        "TanStack Table",
-        "TanStack Router",
         "Redux",
-        "React Hooks & Context"
+        "React Hook Form",
+        "React Hooks & Context",
+        "TanStack Query",
+        "TanStack Router",
+        "TanStack Table",
+        "Zod",
+        "Zustand"
       ]
     },
     {
       "id": "performance",
       "label": "Performance & Quality",
       "skills": [
-        "React Compiler",
-        "SSR/CSR/SSG",
-        "Code Splitting",
         "Caching",
+        "CI/CD",
+        "Code Splitting",
+        "Idempotency Keys",
+        "React Compiler",
+        "Redis Rate-Limiter",
+        "Resource Compression",
         "SEO",
-        "Web Accessibility",
+        "SOLID/DRY",
+        "SSR/CSR/SSG",
+        "TDD/BDD",
         "Vite",
         "Vitest",
-        "CI/CD",
-        "TDD/BDD",
-        "SOLID/DRY",
-        "Redis Rate-Limiter",
-        "Idempotency Keys",
-        "Resource Compression"
+        "Web Accessibility"
       ]
     },
     {
       "id": "cloud",
       "label": "Cloud, Auth & Backend",
       "skills": [
-        "Node.js",
-        "Express.js",
-        "REST APIs",
-        "GraphQL (Basics)",
-        "OAuth 2.0 (PKCE)",
         "AWS Exposure (Lambda, API Gateway, S3, CloudFront, Cognito, WAF)",
         "Cloudflare",
         "Drizzle ORM (Beginner)",
-        "PostgreSQL (Beginner)"
+        "Express.js",
+        "GraphQL (Basics)",
+        "Node.js",
+        "OAuth 2.0 (PKCE)",
+        "PostgreSQL (Beginner)",
+        "REST APIs",
+        "SSE Streaming",
+        "WebSockets"
       ]
     },
     {
       "id": "ai",
       "label": "AI Engineering & Leadership",
       "skills": [
-        "Claude Code",
-        "GitHub Copilot",
-        "Copilot Instructions",
-        "Prompt Engineering",
         "AI Agents",
-        "Platform Architecture",
-        "HLD/LLD",
-        "Technical Mentoring",
+        "Claude Code",
+        "Copilot Instructions",
         "GitHub Actions",
-        "Zod",
-        "React Hook Form"
+        "GitHub Copilot",
+        "HLD/LLD",
+        "Platform Architecture",
+        "Prompt Engineering",
+        "Technical Mentoring"
       ]
     }
   ]
