@@ -17,7 +17,7 @@ export const IdentityCard = ({ profile }: { profile: Profile }) => (
 
       <h1 className="text-3xl leading-[1.1] font-semibold tracking-tight text-fg sm:text-4xl lg:text-[44px]">
         <span className="block">{profile.headline}</span>
-        <span className="block text-gradient-animated bg-linear-to-r from-indigo-ink via-cyan-ink to-emerald-ink bg-clip-text text-transparent">
+        <span className="text-gradient-animated block bg-linear-to-r from-indigo-ink via-cyan-ink to-emerald-ink bg-clip-text text-transparent">
           {profile.headlineAccent}
         </span>
       </h1>
