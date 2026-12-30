@@ -1,14 +1,14 @@
+import type { LucideIcon } from 'lucide-react';
+
 interface SectionHeadingProps {
   title: string;
   subtitle?: string;
+  icon?: LucideIcon;
 }
 
-export const SectionHeading = ({ title, subtitle }: SectionHeadingProps) => (
+export const SectionHeading = ({ title, subtitle, icon: Icon }: SectionHeadingProps) => (
   <div className="flex items-start gap-3">
-    <span
-      aria-hidden
-      className="mt-1 h-6 w-1 shrink-0 rounded-full bg-linear-to-b from-indigo-mark to-cyan-mark"
-    />
+    {Icon && <Icon className="mt-1 h-5 w-5 shrink-0 text-fg-muted" aria-hidden />}
     <div>
       <h2 className="text-xl font-semibold tracking-tight text-fg sm:text-2xl">{title}</h2>
       {subtitle && <p className="mt-1 font-mono text-xs text-fg-faint">{subtitle}</p>}

@@ -145,42 +145,16 @@
   }
 }
 
-@keyframes gradient-shift {
-  0%,
-  100% {
-    background-position: 0% 50%;
-  }
-  50% {
-    background-position: 100% 50%;
-  }
-}
-
-@keyframes reveal-up {
-  from {
-    opacity: 0;
-    transform: translateY(18px);
-  }
+@keyframes orbit-cw {
   to {
-    opacity: 1;
-    transform: none;
+    transform: rotate(360deg);
   }
 }
 
-@utility animate-enter {
-  animation: reveal-up 0.8s cubic-bezier(0.22, 1, 0.36, 1) both;
-}
-
-@supports (animation-timeline: view()) {
-  .reveal {
-    animation: reveal-up linear both;
-    animation-timeline: view();
-    animation-range: entry 0% entry 35%;
+@keyframes orbit-ccw {
+  to {
+    transform: rotate(-360deg);
   }
-}
-
-@utility text-gradient-animated {
-  background-size: 200% 200%;
-  animation: gradient-shift 9s ease-in-out infinite;
 }
 
 @utility bg-dot-grid {

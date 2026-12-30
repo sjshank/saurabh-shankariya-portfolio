@@ -5,7 +5,7 @@ import { CopyButton } from '@/shared/ui/copy-button';
 import { SpotlightCard } from '@/shared/ui/spotlight-card';
 
 export const IdentityCard = ({ profile }: { profile: Profile }) => (
-  <SpotlightCard className="animate-enter p-6 sm:p-8 lg:col-span-8">
+  <SpotlightCard className="p-6 sm:p-8 lg:col-span-7">
     <div className="space-y-4">
       <p className="inline-flex items-center gap-2 rounded-full border border-indigo-mark/20 bg-indigo-mark/10 px-2.5 py-1 font-mono text-[10px] tracking-widest text-indigo-ink uppercase">
         <span className="relative flex h-1.5 w-1.5" aria-hidden>
@@ -17,7 +17,7 @@ export const IdentityCard = ({ profile }: { profile: Profile }) => (
 
       <h1 className="text-3xl leading-[1.1] font-semibold tracking-tight text-fg sm:text-4xl lg:text-[44px]">
         <span className="block">{profile.headline}</span>
-        <span className="block text-gradient-animated bg-linear-to-r from-indigo-ink via-cyan-ink to-emerald-ink bg-clip-text text-transparent">
+        <span className="text-gradient-animated block bg-linear-to-r from-indigo-ink via-cyan-ink to-emerald-ink bg-clip-text text-transparent">
           {profile.headlineAccent}
         </span>
       </h1>

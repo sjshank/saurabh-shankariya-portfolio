@@ -5,24 +5,24 @@ import { cn } from '@/shared/lib/cn';
 import { SpotlightCard } from '@/shared/ui/spotlight-card';
 
 export const ImpactMetrics = ({ metrics }: { metrics: Profile['metrics'] }) => (
-  <SpotlightCard className="animate-enter p-5 [animation-delay:120ms] lg:col-span-4">
-    <div className="mb-3 flex items-center justify-between">
+  <SpotlightCard className="p-5 lg:col-span-12">
+    <div className="mb-3 flex items-center gap-2">
+      <Zap className="h-3.5 w-3.5 text-emerald-mark" aria-hidden />
       <h2 className="font-mono text-[10px] tracking-widest text-fg-subtle uppercase">
         {metrics.title}
       </h2>
-      <Zap className="h-3.5 w-3.5 text-emerald-mark" aria-hidden />
     </div>
 
-    <dl className="grid grid-cols-2 gap-3">
+    <dl className="grid grid-cols-2 gap-2 lg:grid-cols-4">
       {metrics.items.map((metric) => (
         <div
           key={metric.label}
-          className="flex flex-col-reverse justify-center rounded-xl border border-line-soft bg-surface-raised p-3.5 transition-colors hover:border-line-strong"
+          className="flex flex-col-reverse justify-center rounded-xl border border-line-soft bg-surface-raised px-2.5 py-2"
         >
-          <dt className="mt-1 text-[11px] text-fg-subtle">{metric.label}</dt>
+          <dt className="mt-0.5 text-[10px] text-fg-subtle">{metric.label}</dt>
           <dd
             className={cn(
-              'font-mono text-2xl font-semibold tracking-tight',
+              'font-mono text-lg font-semibold tracking-tight',
               accentText[metric.accent],
             )}
           >
