@@ -24,3 +24,11 @@ export const accentFill: Record<Accent, string> = {
   blue: 'fill-blue-mark',
   emerald: 'fill-emerald-mark',
 };
+
+export const accentDot: Record<Accent, string> = {
+  neutral: 'bg-fg-subtle',
+  indigo: 'bg-indigo-mark',
+  cyan: 'bg-cyan-mark',
+  blue: 'bg-blue-mark',
+  emerald: 'bg-emerald-mark',
+};

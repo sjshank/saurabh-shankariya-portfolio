@@ -3,6 +3,7 @@ import { architecturesSchema } from './architecture';
 import { assistantSchema } from './assistant';
 import { experienceSchema } from './experience';
 import { expertiseSchema } from './expertise';
+import { orbitSchema } from './orbit';
 import { profileSchema } from './profile';
 import { projectsSchema } from './project';
 import { siteSchema } from './site';
@@ -12,6 +13,7 @@ export const contentSchemas = {
   profile: profileSchema,
   architectures: architecturesSchema,
   expertise: expertiseSchema,
+  orbit: orbitSchema,
   projects: projectsSchema,
   experience: experienceSchema,
   assistant: assistantSchema,

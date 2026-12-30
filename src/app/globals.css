@@ -147,6 +147,18 @@
   }
 }
 
+@keyframes orbit-cw {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes orbit-ccw {
+  to {
+    transform: rotate(-360deg);
+  }
+}
+
 @utility bg-dot-grid {
   background-image: radial-gradient(var(--dots) 1px, transparent 1px);
   background-size: 26px 26px;

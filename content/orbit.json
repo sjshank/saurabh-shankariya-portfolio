@@ -1,0 +1,26 @@
+{
+  "$schema": "./schemas/orbit.schema.json",
+  "title": "Core Stack",
+  "rings": {
+    "inner": [
+      { "id": "react-js", "label": "React.js", "accent": "cyan" },
+      { "id": "next-js", "label": "Next.js", "accent": "neutral" },
+      { "id": "typescript", "label": "TypeScript", "accent": "blue" },
+      { "id": "frontend-architecture", "label": "Frontend Architecture", "accent": "indigo" },
+      { "id": "ai-engineering", "label": "AI Engineering", "accent": "emerald" },
+      { "id": "micro-frontends", "label": "Micro-frontends", "accent": "cyan" }
+    ],
+    "outer": [
+      { "id": "node-js", "label": "Node.js", "accent": "emerald" },
+      { "id": "aws", "label": "AWS", "accent": "neutral" },
+      { "id": "design-systems", "label": "Design Systems", "accent": "indigo" },
+      { "id": "zustand", "label": "Zustand", "accent": "blue" },
+      { "id": "tanstack-query", "label": "TanStack Query", "accent": "cyan" },
+      { "id": "storybook", "label": "Storybook", "accent": "indigo" },
+      { "id": "ci-cd", "label": "CI/CD", "accent": "emerald" },
+      { "id": "single-spa", "label": "Single-SPA", "accent": "blue" },
+      { "id": "pnpm-monorepo", "label": "pnpm Monorepo", "accent": "neutral" },
+      { "id": "tailwind-css", "label": "Tailwind CSS", "accent": "cyan" }
+    ]
+  }
+}

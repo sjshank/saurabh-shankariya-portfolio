@@ -5,7 +5,7 @@ import { CopyButton } from '@/shared/ui/copy-button';
 import { SpotlightCard } from '@/shared/ui/spotlight-card';
 
 export const IdentityCard = ({ profile }: { profile: Profile }) => (
-  <SpotlightCard className="p-6 sm:p-8 lg:col-span-8">
+  <SpotlightCard className="p-6 sm:p-8 lg:col-span-7">
     <div className="space-y-4">
       <p className="inline-flex items-center gap-2 rounded-full border border-indigo-mark/20 bg-indigo-mark/10 px-2.5 py-1 font-mono text-[10px] tracking-widest text-indigo-ink uppercase">
         {profile.eyebrow}
