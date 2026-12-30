@@ -54,6 +54,7 @@ export const Navbar = ({ site, profile, avatarSrc }: NavbarProps) => (
         )}
         <Link
           href={site.cv.href}
+          prefetch={false}
           download
           className="inline-flex items-center gap-1.5 rounded-xl border border-line bg-control px-3 py-1.5 text-xs text-fg-muted transition-colors hover:border-line-strong hover:text-fg"
         >
