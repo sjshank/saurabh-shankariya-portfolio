@@ -1,6 +1,6 @@
 {
   "$schema": "./schemas/site.schema.json",
-  "url": "https://portfolio.example",
+  "url": "https://sjshank.github.io/saurabh-shankariya-portfolio/",
   "title": "Saurabh Shankariya | Principal / Staff Frontend Engineer",
   "description": "Principal / Staff Frontend Engineer with 13+ years driving React, Next.js, micro-frontend architecture, and enterprise AI workflows.",
   "locale": "en_US",

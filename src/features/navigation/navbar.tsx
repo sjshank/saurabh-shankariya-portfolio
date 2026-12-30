@@ -1,4 +1,5 @@
 import Image from 'next/image';
+import Link from 'next/link';
 import { Download } from 'lucide-react';
 import type { Profile } from '@/domain/profile';
 import type { Site } from '@/domain/site';
@@ -51,14 +52,14 @@ export const Navbar = ({ site, profile, avatarSrc }: NavbarProps) => (
             </span>
           </div>
         )}
-        <a
+        <Link
           href={site.cv.href}
           download
           className="inline-flex items-center gap-1.5 rounded-xl border border-line bg-control px-3 py-1.5 text-xs text-fg-muted transition-colors hover:border-line-strong hover:text-fg"
         >
           <Download className="h-3.5 w-3.5" aria-hidden />
           <span className="sr-only sm:not-sr-only">{site.cv.label}</span>
-        </a>
+        </Link>
         <ThemeToggle />
         <AskAiButton label={site.askAiLabel} />
       </div>
