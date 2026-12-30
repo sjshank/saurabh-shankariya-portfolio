@@ -1,6 +1,6 @@
 {
   "$schema": "./schemas/site.schema.json",
-  "url": "https://portfolio.example",
+  "url": "https://sjshank.github.io/saurabh-shankariya-portfolio/",
   "title": "Saurabh Shankariya | Principal / Staff Frontend Engineer",
   "description": "Principal / Staff Frontend Engineer with 13+ years driving React, Next.js, micro-frontend architecture, and enterprise AI workflows.",
   "locale": "en_US",
@@ -16,6 +16,10 @@
     { "id": "experience", "label": "Experience" }
   ],
   "askAiLabel": "Ask AI",
+  "cv": {
+    "href": "/cv/Saurabh-Shankariya-Engineer.pdf",
+    "label": "Download CV"
+  },
   "skipLinkLabel": "Skip to content",
   "toast": {
     "copied": "copied to clipboard",

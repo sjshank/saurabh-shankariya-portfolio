@@ -2,7 +2,7 @@ import type { ThemePreference } from '@/domain/common';
 
 type ResolvedTheme = Exclude<ThemePreference, 'system'>;
 
-const STORAGE_KEY = 'theme';
+const STORAGE_KEY = 'portfolio-theme';
 const LIGHT_QUERY = '(prefers-color-scheme: light)';
 const ORDER: readonly ThemePreference[] = ['dark', 'light', 'system'];
 

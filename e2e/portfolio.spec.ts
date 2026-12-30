@@ -120,7 +120,7 @@ test('copies the email address', async ({ page, context }) => {
 
 test('remembers the theme and applies it before the page renders', async ({ page }) => {
   await page.goto('/');
-  await page.evaluate(() => localStorage.setItem('theme', 'dark'));
+  await page.evaluate(() => localStorage.setItem('portfolio-theme', 'dark'));
   await page.reload();
   const root = page.locator('html');
   await expect(root).toHaveAttribute('data-theme', 'dark');
@@ -133,7 +133,7 @@ test('remembers the theme and applies it before the page renders', async ({ page
 });
 
 test('System theme follows the device', async ({ page }) => {
-  await page.addInitScript(() => localStorage.setItem('theme', 'system'));
+  await page.addInitScript(() => localStorage.setItem('portfolio-theme', 'system'));
   await page.emulateMedia({ colorScheme: 'light' });
   await page.goto('/');
   await expect(page.getByRole('button', { name: /^Theme: system/ })).toBeVisible();
@@ -144,7 +144,7 @@ test('System theme follows the device', async ({ page }) => {
 
 for (const theme of ['dark', 'light']) {
   test(`has no accessibility violations in ${theme} mode`, async ({ page }) => {
-    await page.addInitScript((value) => localStorage.setItem('theme', value), theme);
+    await page.addInitScript((value) => localStorage.setItem('portfolio-theme', value), theme);
     await page.emulateMedia({ reducedMotion: 'reduce' });
     await page.goto('/');
     expect((await new AxeBuilder({ page }).analyze()).violations).toEqual([]);

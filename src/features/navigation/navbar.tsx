@@ -1,11 +1,14 @@
 import Image from 'next/image';
+import Link from 'next/link';
+import { Download } from 'lucide-react';
 import type { Profile } from '@/domain/profile';
 import type { Site } from '@/domain/site';
 import { ThemeToggle } from '@/shared/theme/theme-toggle';
 import { AskAiButton } from './ask-ai-button';
+import { SectionNav } from './section-nav';
 
 interface NavbarProps {
-  site: Pick<Site, 'navigation' | 'availability' | 'askAiLabel'>;
+  site: Pick<Site, 'navigation' | 'availability' | 'askAiLabel' | 'cv'>;
   profile: Pick<Profile, 'name' | 'initials'>;
   avatarSrc: string | null;
 }
@@ -35,20 +38,7 @@ export const Navbar = ({ site, profile, avatarSrc }: NavbarProps) => (
         </span>
       </a>
 
-      <nav
-        aria-label="Sections"
-        className="hidden items-center gap-1 text-xs font-medium text-fg-subtle md:flex"
-      >
-        {site.navigation.map((item) => (
-          <a
-            key={item.id}
-            href={`#${item.id}`}
-            className="rounded-lg px-3 py-1.5 transition-colors hover:bg-tint hover:text-fg"
-          >
-            {item.label}
-          </a>
-        ))}
-      </nav>
+      <SectionNav items={site.navigation} />
 
       <div className="flex items-center gap-2.5">
         {site.availability.enabled && (
@@ -62,6 +52,15 @@ export const Navbar = ({ site, profile, avatarSrc }: NavbarProps) => (
             </span>
           </div>
         )}
+        <Link
+          href={site.cv.href}
+          prefetch={false}
+          download
+          className="inline-flex items-center gap-1.5 rounded-xl border border-line bg-control px-3 py-1.5 text-xs text-fg-muted transition-colors hover:border-line-strong hover:text-fg"
+        >
+          <Download className="h-3.5 w-3.5" aria-hidden />
+          <span className="sr-only sm:not-sr-only">{site.cv.label}</span>
+        </Link>
         <ThemeToggle />
         <AskAiButton label={site.askAiLabel} />
       </div>

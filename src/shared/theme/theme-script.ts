@@ -2,7 +2,7 @@
 export const themeScript = `(() => {
   const root = document.documentElement;
   let theme = null;
-  try { theme = localStorage.getItem('theme'); } catch {}
+  try { theme = localStorage.getItem('portfolio-theme'); } catch {}
   if (!['dark', 'light', 'system'].includes(theme)) theme = root.dataset.defaultTheme;
   if (theme === 'system') theme = matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
   root.dataset.theme = theme;

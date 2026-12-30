@@ -78,6 +78,24 @@
       "type": "string",
       "minLength": 1
     },
+    "cv": {
+      "type": "object",
+      "properties": {
+        "href": {
+          "type": "string",
+          "pattern": "^\\/[\\w./-]+\\.pdf$"
+        },
+        "label": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "href",
+        "label"
+      ],
+      "additionalProperties": false
+    },
     "skipLinkLabel": {
       "type": "string",
       "minLength": 1
@@ -133,6 +151,7 @@
     "availability",
     "navigation",
     "askAiLabel",
+    "cv",
     "skipLinkLabel",
     "toast",
     "notFound"
