@@ -1,6 +1,6 @@
 'use client';
 
-import { Pause, Play } from 'lucide-react';
+import { Orbit as OrbitIcon, Pause, Play } from 'lucide-react';
 import Image from 'next/image';
 import type { CSSProperties } from 'react';
 import { useState } from 'react';
@@ -16,8 +16,8 @@ const RINGS: Record<
   RingName,
   { radius: string; duration: number; offset: number; direction: 'orbit-cw' | 'orbit-ccw' }
 > = {
-  inner: { radius: '27cqi', duration: 32, offset: 0, direction: 'orbit-cw' },
-  outer: { radius: '35cqi', duration: 48, offset: 18, direction: 'orbit-ccw' },
+  inner: { radius: '31cqi', duration: 32, offset: 0, direction: 'orbit-cw' },
+  outer: { radius: '40cqi', duration: 48, offset: 18, direction: 'orbit-ccw' },
 };
 
 const COUNTER_DIRECTION = { 'orbit-cw': 'orbit-ccw', 'orbit-ccw': 'orbit-cw' } as const;
@@ -104,9 +104,12 @@ export const KeywordOrbit = ({
   return (
     <SpotlightCard className="flex flex-col p-5 sm:p-6 lg:col-span-5">
       <div className="mb-3 flex items-center justify-between">
-        <h2 className="font-mono text-[10px] tracking-widest text-fg-subtle uppercase">
-          {orbit.title}
-        </h2>
+        <div className="flex items-center gap-2">
+          <OrbitIcon className="h-3.5 w-3.5 text-cyan-mark" aria-hidden />
+          <h2 className="font-mono text-[10px] tracking-widest text-fg-subtle uppercase">
+            {orbit.title}
+          </h2>
+        </div>
         <button
           type="button"
           onClick={() => setIsPlaying((playing) => !playing)}

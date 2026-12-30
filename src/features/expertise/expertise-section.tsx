@@ -1,10 +1,11 @@
+import { Cpu } from 'lucide-react';
 import type { Expertise } from '@/domain/expertise';
 import { SectionHeading } from '@/shared/ui/section-heading';
 import { SpotlightCard } from '@/shared/ui/spotlight-card';
 
 export const ExpertiseSection = ({ expertise }: { expertise: Expertise }) => (
   <section id="expertise" className="scroll-mt-24 space-y-4">
-    <SectionHeading title={expertise.title} subtitle={expertise.subtitle} />
+    <SectionHeading title={expertise.title} subtitle={expertise.subtitle} icon={Cpu} />
 
     <div className="grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-3">
       {expertise.items.map((domain) => (

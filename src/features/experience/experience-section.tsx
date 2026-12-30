@@ -1,6 +1,6 @@
 'use client';
 
-import { ChevronRight } from 'lucide-react';
+import { Briefcase, ChevronRight } from 'lucide-react';
 import { Tabs } from 'radix-ui';
 import type { Experience, Role } from '@/domain/experience';
 import { Pill } from '@/shared/ui/pill';
@@ -71,7 +71,7 @@ const RoleDetails = ({ role }: { role: Role }) => (
 
 export const ExperienceSection = ({ experience }: { experience: Experience }) => (
   <section id="experience" className="scroll-mt-24 space-y-4">
-    <SectionHeading title={experience.title} />
+    <SectionHeading title={experience.title} icon={Briefcase} />
 
     <Tabs.Root
       defaultValue={experience.items[0]?.id}

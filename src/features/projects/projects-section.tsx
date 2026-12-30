@@ -1,3 +1,4 @@
+import { FolderKanban } from 'lucide-react';
 import type { Projects } from '@/domain/project';
 import { SectionHeading } from '@/shared/ui/section-heading';
 import { ProjectCard } from './project-card';
@@ -5,7 +6,7 @@ import { ProjectCard } from './project-card';
 export const ProjectsSection = ({ projects }: { projects: Projects }) => (
   <section id="projects" className="scroll-mt-24 space-y-4">
     <div className="flex flex-wrap items-end justify-between gap-3">
-      <SectionHeading title={projects.title} />
+      <SectionHeading title={projects.title} icon={FolderKanban} />
       <span className="font-mono text-[11px] text-fg-faint">{projects.hint}</span>
     </div>
 
