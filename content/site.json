@@ -16,6 +16,10 @@
     { "id": "experience", "label": "Experience" }
   ],
   "askAiLabel": "Ask AI",
+  "cv": {
+    "href": "/cv/Saurabh-Shankariya-Engineer.pdf",
+    "label": "Download CV"
+  },
   "skipLinkLabel": "Skip to content",
   "toast": {
     "copied": "copied to clipboard",

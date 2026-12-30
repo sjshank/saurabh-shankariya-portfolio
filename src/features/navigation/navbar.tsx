@@ -1,4 +1,5 @@
 import Image from 'next/image';
+import { Download } from 'lucide-react';
 import type { Profile } from '@/domain/profile';
 import type { Site } from '@/domain/site';
 import { ThemeToggle } from '@/shared/theme/theme-toggle';
@@ -6,7 +7,7 @@ import { AskAiButton } from './ask-ai-button';
 import { SectionNav } from './section-nav';
 
 interface NavbarProps {
-  site: Pick<Site, 'navigation' | 'availability' | 'askAiLabel'>;
+  site: Pick<Site, 'navigation' | 'availability' | 'askAiLabel' | 'cv'>;
   profile: Pick<Profile, 'name' | 'initials'>;
   avatarSrc: string | null;
 }
@@ -50,6 +51,14 @@ export const Navbar = ({ site, profile, avatarSrc }: NavbarProps) => (
             </span>
           </div>
         )}
+        <a
+          href={site.cv.href}
+          download
+          className="inline-flex items-center gap-1.5 rounded-xl border border-line bg-control px-3 py-1.5 text-xs text-fg-muted transition-colors hover:border-line-strong hover:text-fg"
+        >
+          <Download className="h-3.5 w-3.5" aria-hidden />
+          <span className="sr-only sm:not-sr-only">{site.cv.label}</span>
+        </a>
         <ThemeToggle />
         <AskAiButton label={site.askAiLabel} />
       </div>

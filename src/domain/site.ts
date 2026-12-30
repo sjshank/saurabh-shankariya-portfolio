@@ -18,6 +18,7 @@ export const siteSchema = z.strictObject({
   availability: z.strictObject({ enabled: z.boolean(), label: textSchema }),
   navigation: uniqueListOf(z.strictObject({ id: sectionIdSchema, label: textSchema })),
   askAiLabel: textSchema,
+  cv: z.strictObject({ href: z.string().regex(/^\/[\w./-]+\.pdf$/), label: textSchema }),
   skipLinkLabel: textSchema,
   toast: z.strictObject({ copied: textSchema, failed: textSchema }),
   notFound: z.strictObject({ title: textSchema, message: textSchema, action: textSchema }),
