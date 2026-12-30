@@ -70,7 +70,7 @@ const RoleDetails = ({ role }: { role: Role }) => (
 );
 
 export const ExperienceSection = ({ experience }: { experience: Experience }) => (
-  <section id="experience" className="scroll-mt-24 space-y-4">
+  <section id="experience" className="reveal scroll-mt-24 space-y-4">
     <SectionHeading title={experience.title} />
 
     <Tabs.Root

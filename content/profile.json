@@ -27,6 +27,9 @@
     "title": "Measurable Impact",
     "items": [
       { "value": "13+", "label": "Yrs Experience", "accent": "neutral" },
+      { "value": "25+", "label": "Enterprise Projects", "accent": "blue" },
+      { "value": "8", "label": "Clients Served", "accent": "emerald" },
+      { "value": "6", "label": "Certifications", "accent": "cyan" },
       { "value": "70%", "label": "Platform Perf Gain", "accent": "emerald" },
       { "value": "55%", "label": "SSR/SSG Boost", "accent": "cyan" },
       { "value": "25–40%", "label": "Latency Cut", "accent": "indigo" }

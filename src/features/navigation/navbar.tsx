@@ -3,6 +3,7 @@ import type { Profile } from '@/domain/profile';
 import type { Site } from '@/domain/site';
 import { ThemeToggle } from '@/shared/theme/theme-toggle';
 import { AskAiButton } from './ask-ai-button';
+import { SectionNav } from './section-nav';
 
 interface NavbarProps {
   site: Pick<Site, 'navigation' | 'availability' | 'askAiLabel'>;
@@ -35,20 +36,7 @@ export const Navbar = ({ site, profile, avatarSrc }: NavbarProps) => (
         </span>
       </a>
 
-      <nav
-        aria-label="Sections"
-        className="hidden items-center gap-1 text-xs font-medium text-fg-subtle md:flex"
-      >
-        {site.navigation.map((item) => (
-          <a
-            key={item.id}
-            href={`#${item.id}`}
-            className="rounded-lg px-3 py-1.5 transition-colors hover:bg-tint hover:text-fg"
-          >
-            {item.label}
-          </a>
-        ))}
-      </nav>
+      <SectionNav items={site.navigation} />
 
       <div className="flex items-center gap-2.5">
         {site.availability.enabled && (

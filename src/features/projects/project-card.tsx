@@ -25,7 +25,7 @@ export const ProjectCard = ({ project, labels }: ProjectCardProps) => {
 
   return (
     <Dialog.Root open={open} onOpenChange={setOpen}>
-      <SpotlightCard className="group min-h-61.25 cursor-pointer p-6">
+      <SpotlightCard className="group min-h-61.25 cursor-pointer p-6 hover:-translate-y-0.5 hover:shadow-[0_18px_40px_-24px_var(--indigo-mark)]">
         <div className="space-y-3">
           <div className="flex items-center justify-between gap-2">
             <span className="font-mono text-[10px] tracking-widest text-fg-faint uppercase">

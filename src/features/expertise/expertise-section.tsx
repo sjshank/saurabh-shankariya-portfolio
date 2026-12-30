@@ -3,7 +3,7 @@ import { SectionHeading } from '@/shared/ui/section-heading';
 import { SpotlightCard } from '@/shared/ui/spotlight-card';
 
 export const ExpertiseSection = ({ expertise }: { expertise: Expertise }) => (
-  <section id="expertise" className="scroll-mt-24 space-y-4">
+  <section id="expertise" className="reveal scroll-mt-24 space-y-4">
     <SectionHeading title={expertise.title} subtitle={expertise.subtitle} />
 
     <div className="grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-3">

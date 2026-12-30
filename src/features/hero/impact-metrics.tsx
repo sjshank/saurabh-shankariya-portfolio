@@ -5,7 +5,7 @@ import { cn } from '@/shared/lib/cn';
 import { SpotlightCard } from '@/shared/ui/spotlight-card';
 
 export const ImpactMetrics = ({ metrics }: { metrics: Profile['metrics'] }) => (
-  <SpotlightCard className="p-5 lg:col-span-4">
+  <SpotlightCard className="animate-enter p-5 [animation-delay:120ms] lg:col-span-4">
     <div className="mb-3 flex items-center justify-between">
       <h2 className="font-mono text-[10px] tracking-widest text-fg-subtle uppercase">
         {metrics.title}
@@ -17,7 +17,7 @@ export const ImpactMetrics = ({ metrics }: { metrics: Profile['metrics'] }) => (
       {metrics.items.map((metric) => (
         <div
           key={metric.label}
-          className="flex flex-col-reverse justify-center rounded-xl border border-line-soft bg-surface-raised p-3.5"
+          className="flex flex-col-reverse justify-center rounded-xl border border-line-soft bg-surface-raised p-3.5 transition-colors hover:border-line-strong"
         >
           <dt className="mt-1 text-[11px] text-fg-subtle">{metric.label}</dt>
           <dd
